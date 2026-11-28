@@ -12,7 +12,7 @@ function renderBooks(filter) {
 
   const booksHtml = books
     .map((book) => {
-      return `<div class="book>
+      return `<div class="book">
 <figure class="book__img--wrapper">
 <img class="book__img" src="${book.url}" alt=""/>
 </figure>
@@ -59,6 +59,8 @@ setTimeout(() => {
 });
 
 function getBooks() {
+  new Promise((resolve, reject)
+)
   return [
     {
       id: 1,
